@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training Registration Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Calibri;
+}
+
+body{
+    background:#f4f7fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.box{
+    width:450px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 0px 15px lightgray;
+}
+
+h2{
+    text-align:center;
+    color:#8e44ad;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:12px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+.gender{
+    margin-top:8px;
+}
+
+.gender input{
+    width:auto;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background:#8e44ad;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#6c3483;
+}
+
+#output{
+    text-align:center;
+    color:green;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Training Registration Form</h2>
+
+<label>Student Name</label>
+<input type="text" id="student">
+
+<label>Email</label>
+<input type="email" id="email">
+
+<label>Contact Number</label>
+<input type="text" id="contact">
+
+<label>Select Training</label>
+
+<select id="training">
+<option value="">Choose Training</option>
+<option>Full Stack Development</option>
+<option>Generative AI</option>
+<option>React JS</option>
+<option>Python Programming</option>
+<option>Java Programming</option>
+<option>Data Science</option>
+<option>Cyber Security</option>
+<option>UI / UX Design</option>
+</select>
+
+<label>Training Duration</label>
+
+<select id="time">
+<option value="">Choose Duration</option>
+<option>30 Days</option>
+<option>45 Days</option>
+<option>2 Months</option>
+<option>6 Months</option>
+</select>
+
+<label>Class Mode</label>
+
+<div class="gender">
+<input type="radio" name="class" value="Online"> Online
+&nbsp;&nbsp;
+<input type="radio" name="class" value="Offline"> Offline
+</div>
+
+<label>Payment Option</label>
+
+<select id="pay">
+<option value="">Choose Payment</option>
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Cash</option>
+</select>
+
+<label>Reason for Joining</label>
+
+<textarea id="reason" rows="4"></textarea>
+
+<button onclick="checkDetails()">Submit</button>
+
+<p id="output"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
